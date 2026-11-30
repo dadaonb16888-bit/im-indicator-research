@@ -1,0 +1,20 @@
+{
+  "start": "2022-07-22",
+  "end": "2026-10-08",
+  "frames": [5, 15],
+  "horizons": [5, 15, 30, 60],
+  "indicators": ["ema_ratio", "macd_hist", "adx", "di_spread", "rsi", "cci", "natr", "bb_pct",
+                 "bb_width", "close_vs_vwap", "rvol_median", "oi_pct_5", "relative_basis"],
+  "split_fractions": [0.6, 0.2],
+  "embargo_days": 1,
+  "entry_delay_minutes": 1,
+  "cost_bps": [1, 3, 6],
+  "quantiles": 5,
+  "min_ic_days": 30,
+  "min_ic_pairs": 4,
+  "hac_lags": 5,
+  "bootstrap_block_days": 5,
+  "bootstrap_draws": 1000,
+  "seed": 20261130,
+  "fdr_alpha": 0.05
+}

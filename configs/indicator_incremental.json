@@ -1,0 +1,12 @@
+{
+  "ridge_alpha": 0.01,
+  "min_days_per_split": 30,
+  "targets": ["execution_return", "diagnostic_return"],
+  "groups": {
+    "trend": ["ema_ratio", "macd_hist", "adx", "di_spread"],
+    "oscillators": ["rsi", "cci", "bb_pct"],
+    "volatility": ["natr", "bb_width"],
+    "vwap": ["close_vs_vwap"],
+    "open_interest": ["oi_pct_5"]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "contract": {
+    "product": "IM",
+    "multiplier": 200,
+    "tick": 0.2,
+    "margin_rate": 0.15
+  },
+  "signals": {
+    "fast_ema": 20,
+    "slow_ema": 60,
+    "atr_period": 14,
+    "slope_bars": 3,
+    "breakout_bars": 6,
+    "opening_range_bars": 6,
+    "volume_days": 10,
+    "min_volume_days": 5,
+    "volume_multiple": 1.5,
+    "use_minute_ema": true,
+    "pullback_bars": 5,
+    "pullback_band_atr": 0.35,
+    "stop_buffer_ticks": 1,
+    "afternoon_start": "14:00",
+    "morning_min_bars": 6,
+    "morning_min_move_atr": 0.5,
+    "enable_afternoon": true
+  },
+  "exits": {
+    "min_stop_atr": 0.5,
+    "max_stop_atr": 1.5,
+    "protect_r": 1.0,
+    "protection": "break_even",
+    "partial_fraction": 0.5,
+    "chandelier_bars": 15,
+    "chandelier_multiple": 2.5,
+    "check_minutes": 10,
+    "progress_minutes": 20,
+    "expiry_minutes": 30,
+    "min_progress_r": 0.3,
+    "structure_exit": true,
+    "reversal_exit": true,
+    "vwap_exit": true,
+    "entry_cutoff": "14:45",
+    "force_exit": "14:50"
+  },
+  "fees": [
+    {
+      "effective": "2022-07-22",
+      "open_rate": 2.3e-05,
+      "close_today_rate": 0.000345
+    },
+    {
+      "effective": "2023-03-20",
+      "open_rate": 2.3e-05,
+      "close_today_rate": 0.00023
+    }
+  ],
+  "costs": {
+    "normal": {
+      "half_spread_ticks": 1,
+      "slippage_ticks": 1,
+      "impact_ticks": 0,
+      "fee_multiplier": 1.0,
+      "participation": 0.05
+    },
+    "conservative": {
+      "half_spread_ticks": 1,
+      "slippage_ticks": 2,
+      "impact_ticks": 1,
+      "fee_multiplier": 1.25,
+      "participation": 0.025
+    },
+    "stress": {
+      "half_spread_ticks": 2,
+      "slippage_ticks": 3,
+      "impact_ticks": 2,
+      "fee_multiplier": 1.5,
+      "participation": 0.01
+    }
+  },
+  "initial_capital": 2000000.0,
+  "max_lots": 2,
+  "risk_fraction": 0.0035,
+  "leverage_limit": 2.0,
+  "margin_fraction": 0.6,
+  "indicative_limit_fraction": 0.1,
+  "development_end": "2024-12-31",
+  "validation_end": "2025-12-31"
+}

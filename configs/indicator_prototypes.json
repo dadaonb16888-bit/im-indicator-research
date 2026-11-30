@@ -1,0 +1,18 @@
+{
+  "train_days": 360,
+  "test_days": 120,
+  "minimum_test_days": 60,
+  "embargo_days": 1,
+  "signal_delay_minutes": 1,
+  "trend_adx_quantile": 0.55,
+  "range_adx_quantile": 0.45,
+  "breakout_volume_quantile": 0.60,
+  "breakout_bars": 6,
+  "range_rsi_oversold": 35,
+  "pullback_band_atr": 0.45,
+  "stop_atr": 1.25,
+  "morning_force_exit": "11:25",
+  "max_holding_minutes": {"breakout": 60, "pullback": 60, "range_reversal": 30},
+  "indicative_regular_limit": 0.10,
+  "indicative_expiry_limit": 0.20
+}

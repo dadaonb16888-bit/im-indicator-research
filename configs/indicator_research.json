@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "timezone": "Asia/Shanghai",
+  "raw": "期货/股指期货/分钟_当月下月_拼接/_raw",
+  "spot": "指数/股指/分钟_指数/中证1000_000852_指数_1分钟.csv",
+  "calendar": "因子/IM_V1/来源核验_20260930/20261001T040832Z/cffex_calendar.csv",
+  "metadata": "因子/IM_V1/来源核验_20260930/20261001T040832Z/im_contract_metadata_verified.csv",
+  "daily": "因子/IM_V1/IM全合约核验_20260930/im_daily_tushare_full.csv",
+  "tick_size": 0.2,
+  "map_by": "volume",
+  "frames": [1, 5, 15, 30, 60],
+  "ema": [20, 60],
+  "macd": [12, 26, 9],
+  "wilder": 14,
+  "roc": [5, 15, 30],
+  "cci": 20,
+  "bollinger": [20, 2],
+  "bandwidth_rank": 60,
+  "donchian": [20, 55],
+  "rvol_days": 20,
+  "oi_lags": [1, 5, 15, 30],
+  "value_area": 0.70
+}

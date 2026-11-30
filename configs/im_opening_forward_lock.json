@@ -1,0 +1,40 @@
+{
+  "freeze_date_shanghai": "2026-11-24",
+  "observation_start_date": "2026-11-25",
+  "candidate": "IM opening + afternoon continuation",
+  "starting_capital_cny": 2000000,
+  "config": "configs/phase1.json",
+  "config_sha256": "b9ccb50503a797ba6fd8a9639c55928255e26737a2f5545833a9ffe50ae66b34",
+  "phase1_code_sha256": {
+    "__init__.py": "897d79a7843233ec24d2d995ab92b9f6ab3aeeabb32470d4288197a021072219",
+    "__main__.py": "e18b7cbd0e464d296612a62fa28686c6a3af7dda89789c925188806ada1e9ac0",
+    "backtest.py": "c5fd01befae2bea8a53d83335c1069064a810aac579339317ea40d825dd5d00d",
+    "config.py": "225258ac689a52389b31125db6524338cc5b0bec53a19e23590855618f974977",
+    "execution.py": "f4eaa01c380b1a54af468e293572c456e2e4ba59e2ed0253aae427d71a5ca282",
+    "exits.py": "a1ee11b6c467596947c8ea19d0f390088cff22ba741a005066d13c1de3b4abc0",
+    "indicators.py": "605b8b09cb0217b669f39eb4211aa521e02de636dd33e18711428acf9cd63143",
+    "market.py": "d7eb90af5922483e00047d5eeda8a97957bab9db610d38e42c4e362551bcf2a1",
+    "reporting.py": "ecd7ba837c2314ab42387f18c2373a16384cac78c31d98df5029ff7f3d8a0204",
+    "research.py": "1358ed4dd5301a0522eb29ba3f57f9e2564270e9aaf62146021068293142c51d",
+    "trend.py": "d2be017897b0ced2e5413121c4e2ba6d8f8e999b260c22290ffc46af1ee16f98"
+  },
+  "cost_cases": [
+    "normal",
+    "conservative",
+    "stress"
+  ],
+  "admission": "reviewed minute timestamps and OHLCV, CFFEX trade calendar and contract roll, and dated settlement/price-limit evidence; track excluded sessions and reasons",
+  "warmup": "same-contract history must satisfy frozen 30m EMA and same-slot volume minima; historical input may warm indicators without emitting evaluation trades",
+  "first_review_after_warmed_up_sessions": 60,
+  "review_metrics": [
+    "eligible sessions",
+    "closed trades",
+    "net PnL per cost case",
+    "trade expectancy",
+    "minute close drawdown",
+    "net PnL excluding two largest wins",
+    "afternoon and opening attribution",
+    "rejected and unresolved executions"
+  ],
+  "decision_rule": "a research checkpoint, with profitability, concentration, and evidence coverage reported separately; revised parameters require a new lock and new out-of-sample window"
+}
